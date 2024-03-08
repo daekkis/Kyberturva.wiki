@@ -1,6 +1,6 @@
 # VMWare-verkko
 
-VMWaren NAT-verkossa on valmiina TCP/IP-verkon ydinpalvelut. Koulun koneissa verkko on seuraavanlainen: 
+**VMWaren NAT-verkossa on valmiina TCP/IP-verkon ydinpalvelut. Koulun koneissa verkko on seuraavanlainen:**
 
 ![DNS palvelimesta kuvio drawio](https://github.com/daekkis/Kyberturva/assets/156065221/63178122-c2cc-4f8d-abfa-151061d5324a)
 
